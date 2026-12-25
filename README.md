@@ -1,6 +1,9 @@
 <div align="center">
-  <img src="https://vercel.app👋&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20Diploma%20Student%20@%20PVPIT%20Budhgaon&descAlignY=58&descSize=16" width="100%"/>
+  <h1>Hi there, I'm Suraj Patil 👋</h1>
+  <h3>Computer Engineering Diploma Student @ PVPIT, Budhgaon</h3>
 </div>
+
+---
 
 ### 👨‍💻 About Me
 - 🎓 Pursuing **Diploma in Computer Engineering** at **PVPIT, Budhgaon (MSBTE)**
@@ -13,23 +16,11 @@
 
 ### 🛠️ Languages & Tech Stack
 
-<p align="left">
-  <img src="https://shields.io" alt="C" />
-  <img src="https://shields.io" alt="C++" />
-  <img src="https://shields.io" alt="MySQL" />
-  <img src="https://shields.io" alt="Java" />
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="GitHub" />
-</p>
-
----
-
-### 📊 My GitHub Stats
-
-<div align="center">
-  <img src="https://vercel.app" height="165" />
-  <img src="https://demolab.com" height="165" />
-</div>
+| Category | Technologies |
+| :--- | :--- |
+| **Proficient In** | `C`, `C++`, `SQL (MySQL)` |
+| **Currently Learning** | `Java`, `Python` |
+| **Tools & Platforms** | `GitHub`, `Windows`, `Linux (Basic)` |
 
 ---
 
