@@ -22,8 +22,10 @@
 | **Currently Learning** | `Java`, `Python` |
 | **Tools & Platforms** | `GitHub`, `Windows`, `Linux (Basic)` |
 ### 🚀 Featured Projects
+* **[College Library Database System (SQL)](https://github.com)** — A relational database project featuring normalized schemas, constraints, sample records, and 10 analytical SQL queries.
 * **[ATM Banking System (Java)](https://github.com)** — A console-based Java application simulating ATM operations including PIN verification, balance inquiry, deposit, and withdrawal.
 * **[My Programming Journey](https://github.com)** — A structured collection of my daily practice programs in C, C++, Java, Python, and SQL.
+*
 
 ---
 ---
